@@ -1,0 +1,2 @@
+wwwroot\index.html
+C:\Users\egor\Desktop\derestov dolg\CustomersAPI\wwwroot\index.html
